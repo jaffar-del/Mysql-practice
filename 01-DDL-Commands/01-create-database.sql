@@ -1,0 +1,7 @@
+-- DDL: CREATE DATABASE
+
+CREATE DATABASE college;
+
+SHOW DATABASES;
+
+USE college;
